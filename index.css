@@ -1,0 +1,339 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.sepration {
+    height: 12px;
+    background-color:#2d4fc4;
+    width: 100%;
+}
+
+.mainImage {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.mainImage img {
+    width: 430px;
+    height: 130px;
+}
+
+.image1 img {
+    width: 730px;
+    height: 600px;
+}
+
+.text {
+    font-size: 32px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 45px;
+
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.shortimages {
+    display: flex;
+    padding: 10px;
+    gap: 30px;
+
+}
+
+.image1 {
+    margin-left: 100px;
+}
+
+.middle {
+    height: 900px;
+    background-color: #2d4fc4;
+    width: 100%;
+    margin-top: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 45px;
+    background-color: rgb(255, 255, 255);
+    height: 450px;
+    width: 700px;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin-top: 300px;
+
+}
+
+.form input {
+    height: 40px;
+    width: 300px;
+    margin-left: 30px;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+.form button {
+    height: 40px;
+    width: 200px;
+    background-color: #2d4fc4;
+    color: white;
+    border-radius: 15px;
+    font-size: 20px;
+    margin-top: 70px;
+    border: none;
+    cursor: pointer;
+    font-weight: 800;
+}
+
+.greet {
+    position: relative;
+    font-size: 33px;
+    bottom: 130px;
+    font-weight: 700;
+    color: #2d4fc4;
+}
+
+.cards {
+    height: 330px;
+    width: 300px;
+    border: 2px solid black;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 150px;
+    border: none;
+    box-shadow: 2px 2px 2px rgb(216, 182, 182);
+}
+
+.card-container {
+    display: flex;
+    gap: 30px;
+}
+
+.card-image {
+    width: 100px;
+    height: 100px;
+    margin-top: 30px;
+    margin-bottom: 5px;
+}
+
+.lowerImage {
+    background-color: aqua;
+    height: 900px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cards h3 {
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.cards p {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    color: rgb(75, 70, 70);
+    line-height: 25px;
+}
+
+.text1 {
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #2d4fc4;
+    font-weight: 500;
+    margin-bottom: 100px;
+    margin-top: 150px;
+}
+
+.line1 {
+    height: 3px;
+    background-color: #2d4fc4;
+    width: 300px;
+}
+
+.line2 {
+    margin-top: 10px;
+    height: 3px;
+    background-color: #2d4fc4;
+    width: 200px;
+
+}
+
+.text2 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 24px;
+    margin-top: 30px;
+    line-height: 10px;
+}
+
+.btn {
+    margin-top: 60px;
+    border: none;
+    border-radius: 15px;
+    height: 70px;
+    width: 290px;
+    background-color:#2d4fc4;
+    color: white;
+    text-align: center;
+    font-family: ;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: rgb(113, 31, 190);
+}
+
+.footer {
+    height: 500px;
+    width: 100%;
+    background-color: #2d4fc4;
+    display: flex;
+
+}
+
+.footImage img {
+    width: 430px;
+    height: 130px;
+    margin-left: 200px;
+}
+/**footer**/
+
+
+footer {
+    background-color: #2d4fc4;
+    color: white;
+    padding: 40px 60px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 0 20px;
+    min-width: 250px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.footer-logo img {
+     margin-top: 15px;
+     margin-left: 150px;   
+     width: 430px;
+    height: 130px;
+}
+
+.footer-section p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.social-icons a {
+    color: white;
+    background: #1e3ca8;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #162d7a;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.footer-bottom a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+.contact{
+margin-top: 20px;    
+margin-left: 190px;
+
+}
+.contact h3{
+    margin-bottom: 40px;
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.contact p{
+    font-size: 20px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+.data{
+    margin-left: 170px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+}
+.social h3{
+    margin-top: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 30px;
+    margin-bottom: 40px;
+
+}
